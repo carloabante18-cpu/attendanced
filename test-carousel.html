@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Carousel</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">   
+    <link rel="stylesheet" href="style1.css">
+    <style>
+        body {
+            padding: 50px 0;
+            background: #f5f5f5;
+        }
+        .test-controls {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .test-btn {
+            background: #3b141c;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            margin: 0 10px;
+            cursor: pointer;
+        }
+        .test-btn:hover {
+            background: #f3961c;
+        }
+    </style>
+</head>
+<body>
+    <div class="test-controls">
+        <h2>Testimonial Carousel Test</h2>
+        <button class="test-btn" onclick="testScrollLeft()">Test Scroll Left</button>
+        <button class="test-btn" onclick="testScrollRight()">Test Scroll Right</button>
+        <button class="test-btn" onclick="alert('Current scroll: ' + slider.scrollLeft)">Check Scroll Position</button>
+    </div>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="section-content">
+            <h2 class="section-title">What Our Guests Say</h2>
+            <div class="testimonials-wrapper">
+                <button id="prev-slide" class="slide-button"><i class="fa-solid fa-chevron-left"></i></button>
+                <div class="testimonials-container" id="testimonial-slider">
+                    <div class="testimonial">
+                        <img src="car1.jpg" alt="Guest 1" class="testimonial-image">
+                        <p class="testimonial-text">"An unforgettable experience! Highly recommend!"</p>
+                        <div class="testimonial-stars">★★★★★</div>
+                        <h4 class="testimonial-name">- John Carlo Abante</h4>
+                    </div>
+                    <div class="testimonial">
+                        <img src="car1.jpg" alt="Guest 2" class="testimonial-image">
+                        <p class="testimonial-text">"Amazing place! Will definitely come back!"</p>
+                        <div class="testimonial-stars">★★★★★</div>
+                        <h4 class="testimonial-name">- Jane Smith</h4>
+                    </div>
+                    <div class="testimonial">
+                        <img src="car1.jpg" alt="Guest 3" class="testimonial-image">
+                        <p class="testimonial-text">"Perfect vacation spot! Highly recommended!"</p>
+                        <div class="testimonial-stars">★★★★★</div>
+                        <h4 class="testimonial-name">- Mike Johnson</h4>
+                    </div>
+                    <div class="testimonial">
+                        <img src="car1.jpg" alt="Guest 4" class="testimonial-image">
+                        <p class="testimonial-text">"Beautiful resort! Excellent service!"</p>
+                        <div class="testimonial-stars">★★★★★</div>
+                        <h4 class="testimonial-name">- Sarah Williams</h4>
+                    </div>
+                    <div class="testimonial">
+                        <img src="car1.jpg" alt="Guest 5" class="testimonial-image">
+                        <p class="testimonial-text">"Wonderful experience! Loved every moment!"</p>
+                        <div class="testimonial-stars">★★★★★</div>
+                        <h4 class="testimonial-name">- Robert Davis</h4>
+                    </div>
+                </div>
+                <button id="next-slide" class="slide-button"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Test functions
+        function testScrollLeft() {
+            if (slider) {
+                slider.scrollBy({ left: -380, behavior: 'smooth' });
+                console.log('Scrolled left by 380px');
+            }
+        }
+
+        function testScrollRight() {
+            if (slider) {
+                slider.scrollBy({ left: 380, behavior: 'smooth' });
+                console.log('Scrolled right by 380px');
+            }
+        }
+    </script>
+    <script src="scripts.js"></script>
+</body>
+</html>
